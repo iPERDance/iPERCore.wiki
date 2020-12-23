@@ -1,5 +1,5 @@
 ### 1. Download the released package
-[[Download]](https://download.impersonator.org/iper_windows_released.7z)
+[[Download]](https://download.impersonator.org/iper_windows_released.7z)[[Download(天翼云)]](https://cloud.189.cn/t/2AFRFjyqAVfi)
 
 ### 2. Usage
 uncompress it and open a terminal (Powershell, Windows Terminal, etc.) in this folder:
